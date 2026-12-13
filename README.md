@@ -33,3 +33,5 @@ rung checks R0 and above need it.
 
 Details: [DISCIPLINE.md](DISCIPLINE.md) · [STARTER.md](STARTER.md) ·
 [INSTALL-MEASUREMENTS.md](INSTALL-MEASUREMENTS.md) · [NOTICE](NOTICE)
+
+Team 0: our arbitration rule is written in orchestrators/DECISIONS.md.
