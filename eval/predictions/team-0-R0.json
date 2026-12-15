@@ -1,0 +1,10 @@
+{
+  "team": "team-0",
+  "rung": "R0",
+  "battery": "dev",
+  "predicted_mean": 60.0,
+  "predicted_worst": 50.0,
+  "note": "git transport verification",
+  "manifest_digest": "6f225f251f6f88b1e9df09f3e0c12e2e990076fd87ed8f1a80b82d9ec159e046",
+  "created_at": "2026-12-15T06:15:53Z"
+}
